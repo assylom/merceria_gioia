@@ -1,7 +1,7 @@
 {
   "negozio": {
-    "nome": "[Nome Negozio]",
-    "slogan": "Merceria e filati",
+    "nome": "Merceria Gioia",
+    "slogan": "Filati, bottoni e merceria",
     "email": "[email@tuonegozio.it]",
     "telefono": "[+39 000 000 0000]",
     "indirizzo": "[Via Esempio 1, 00000 Città (XX)]",
@@ -19,7 +19,7 @@
   "testi": {
     "barra_annuncio": "Spedizione gratuita sopra 49 € · Ritiro gratuito in negozio",
     "hero_titolo": "Fili, colori e piccole meraviglie per le tue mani",
-    "hero_sottotitolo": "Filati morbidi, bottoni, nastri e tutto il necessario per cucire, lavorare a maglia e all'uncinetto. Scelti uno a uno in [Nome Negozio].",
+    "hero_sottotitolo": "Filati morbidi, bottoni, nastri e tutto il necessario per cucire, lavorare a maglia e all'uncinetto. Scelti uno a uno in Merceria Gioia.",
     "hero_bottone": "Scopri il negozio",
     "chi_siamo": "## Una bottega piena di colori\n\n[Racconta qui la storia del tuo negozio: quando è nato, chi ci lavora, cosa lo rende speciale.]\n\nIn bottega trovi filati di lana, cotone e fibre naturali, bottoni di ogni forma, nastri, passamanerie e tutto quello che serve per i tuoi progetti.\n\n## Vieni a trovarci\n\nPassa in negozio per toccare i filati con mano, chiedere un consiglio o ritirare il tuo ordine online.",
     "newsletter_titolo": "Novità, schemi e colori nuovi, una volta al mese",

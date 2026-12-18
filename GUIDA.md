@@ -1,4 +1,4 @@
-# Guida al sito e-commerce di [Nome Negozio]
+# Guida al sito e-commerce di Merceria Gioia
 
 Questa guida spiega **come è fatto il sito**, **come metterlo online**, **come gestire i prodotti** e **come personalizzarlo**.
 Non serve saper programmare per l'uso quotidiano: prodotti, articoli, testi e colori si cambiano dal pannello `/admin`.
@@ -78,7 +78,7 @@ Tutto ciò che è scritto **tra parentesi quadre** va sostituito con i tuoi dati
 
 | Segnaposto | Dove si trova | Dove si cambia |
 |---|---|---|
-| `[Nome Negozio]` | testata, piè di pagina, testi | Impostazioni → Dati del negozio → Nome (e nei testi della home) |
+| ~~`[Nome Negozio]`~~ ✅ già sostituito con **Merceria Gioia** | testata, piè di pagina, testi | Impostazioni → Dati del negozio → Nome (e nei testi della home) |
 | `[email@tuonegozio.it]` | contatti, pagine informative | Impostazioni → Dati del negozio → Email |
 | `[+39 000 000 0000]` | contatti | Impostazioni → Dati del negozio → Telefono |
 | `[Via Esempio 1, 00000 Città (XX)]` | piè di pagina, Chi siamo, cassa | Impostazioni → Dati del negozio → Indirizzo |
@@ -173,7 +173,7 @@ Il pannello usa il tuo account **GitHub** per l'accesso: può entrare solo chi h
 ### 7.1 Configurazione una tantum
 
 1. **Su GitHub:** **Settings → Developer settings → OAuth Apps → New OAuth App** e compila così:
-   - Application name: `Pannello [Nome Negozio]`
+   - Application name: `Pannello Merceria Gioia`
    - Homepage URL: l'indirizzo del sito (es. `https://tuonegozio.netlify.app`)
    - Authorization callback URL: `https://api.netlify.com/auth/done`
 
