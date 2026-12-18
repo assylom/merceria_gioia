@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Negozio</title>
+<meta name="claude:search" content="Bozza di sito e-commerce per una merceria e negozio di filati: catalogo con filtri, schede prodotto, carrello, cassa con pagamento Stripe o ritiro in negozio, blog e newsletter. Stile pastello con illustrazioni di gomitoli, bottoni e rocchetti.">
+<meta name="description" content="Catalogo di filati, bottoni, nastri e merceria.">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-pagina="negozio">
+<div id="testata"></div>
+<main>
+
+  <section class="intesta">
+    <div class="wrap"><h1 id="titoloNegozio">Tutto il negozio</h1><p class="sotto">Filtra per categoria, colore e fibra.</p></div>
+    
+  </section>
+  <section class="band">
+    <div class="wrap negozio">
+      <aside class="filtri" id="filtri" aria-label="Filtri">
+        <div><h3><label for="fCerca">Cerca</label></h3><input class="campo" id="fCerca" type="search" placeholder="Es. merino, rosa…"></div>
+        <div><h3>Categoria</h3><div class="chips" id="fCat"></div></div>
+        <div><h3>Colore</h3><div class="chips" id="fColori"></div></div>
+        <div><h3>Fibra</h3><div class="chips" id="fFibre"></div></div>
+        <div><h3><label for="fMax">Prezzo fino a <span id="fMaxVal"></span></label></h3><input id="fMax" type="range" min="0" step="1"></div>
+        <label class="check"><input type="checkbox" id="fDisp"> Solo disponibili</label>
+      </aside>
+      <div>
+        <div class="barra-ris">
+          <span id="conteggio"></span>
+          <button class="chip toggle-filtri" id="toggleFiltri" aria-expanded="false" aria-controls="filtri">Filtri</button>
+          <select class="campo" id="ordine" aria-label="Ordina">
+            <option value="rilevanza">In evidenza</option>
+            <option value="prezzo-su">Prezzo crescente</option>
+            <option value="prezzo-giu">Prezzo decrescente</option>
+            <option value="nome">Nome A–Z</option>
+          </select>
+        </div>
+        <div class="griglia" id="risultati"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="piede"></footer>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

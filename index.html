@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merceria e filati</title>
+<meta name="claude:search" content="Bozza di sito e-commerce per una merceria e negozio di filati: catalogo con filtri, schede prodotto, carrello, cassa con pagamento Stripe o ritiro in negozio, blog e newsletter. Stile pastello con illustrazioni di gomitoli, bottoni e rocchetti.">
+<meta name="description" content="Filati, bottoni, nastri e merceria: acquista online o ritira in negozio.">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-pagina="home">
+<div id="testata"></div>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitolo">Fili, colori e piccole meraviglie</h1>
+        <p class="sotto" id="heroSotto"></p>
+        <div class="hero-azioni">
+          <a class="btn" id="heroBtn" href="negozio.html">Scopri il negozio</a>
+          <a class="btn chiaro" href="chi-siamo.html">Vieni in bottega</a>
+        </div>
+        <ul class="garanzie-mini"><li>Pagamenti protetti</li><li>Ritiro gratuito in negozio</li><li>Spedizione in 1–2 giorni</li></ul>
+      </div>
+      <div class="hero-disegno" id="heroDisegno"></div>
+    </div>
+  </section>
+  <div class="striscia" aria-hidden="true"><div class="striscia-in" id="striscia"></div></div>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="testa-sezione"><h2>Cosa cerchi oggi?</h2><a class="link-freccia" href="negozio.html">Tutto il negozio →</a></div>
+      <div class="categorie" id="categorie"></div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="testa-sezione"><h2>In evidenza</h2><a class="link-freccia" href="negozio.html">Vedi tutti →</a></div>
+      <div class="griglia" id="inEvidenza"></div>
+    </div>
+  </section>
+
+  <section class="band garanzie">
+    <div class="wrap">
+      <ul>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><strong>Pagamenti protetti</strong><p>Carta, Apple Pay e Google Pay su pagina sicura Stripe, con verifica 3D Secure.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9ZM5 13v8h14v-8M10 21v-5h4v5"/></svg></span><div><strong>Ritira in bottega</strong><p>Prenota online, ritira e paga direttamente in negozio, senza costi.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><strong>Spedizione veloce</strong><p>Prepariamo il pacco con cura e lo spediamo in 1–2 giorni lavorativi.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="sezBlog">
+    <div class="wrap">
+      <div class="testa-sezione"><h2>Idee e tutorial</h2><a class="link-freccia" href="blog.html">Vai al blog →</a></div>
+      <div class="articoli" id="blogHome"></div>
+    </div>
+  </section>
+
+  <section class="band newsletter" aria-labelledby="nlTitolo">
+    <div class="wrap">
+      <div>
+        <h2 id="nlTitolo">Novità, schemi e colori nuovi</h2>
+        <p class="sotto" id="nlTesto">Iscriviti alla newsletter.</p>
+      </div>
+      <div>
+        <form class="newsletter-form" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>Non compilare <input name="bot-field"></label></p>
+          <input type="email" name="email" id="nlEmail" required placeholder="La tua email" aria-label="La tua email" autocomplete="email">
+          <button class="btn" type="submit">Iscrivimi</button>
+        </form>
+        <label class="check consenso"><input type="checkbox" form="nlForm" name="consenso" value="si" id="nlConsenso" required> Accetto di ricevere la newsletter e ho letto l'<a href="info.html#privacy">informativa privacy</a></label>
+        <p class="esito" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="piede"></footer>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

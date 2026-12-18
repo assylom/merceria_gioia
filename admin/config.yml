@@ -1,0 +1,189 @@
+# =========================================================
+# PANNELLO DI GESTIONE (Decap CMS) — https://decapcms.org
+# Ogni modifica salvata dal pannello aggiorna i file in data/
+# e Netlify ripubblica il sito in automatico (circa 1 minuto).
+# =========================================================
+backend:
+  name: github
+  repo: "assylom/merceria_gioia"
+  branch: main
+  commit_messages:
+    update: "Aggiornato {{collection}} dal pannello"
+
+# Per provare il pannello sul tuo computer: npx decap-server
+local_backend: true
+
+locale: it
+site_url: "https://[tuo-sito].netlify.app"
+media_folder: "images/uploads"
+public_folder: "images/uploads"
+
+collections:
+  # ---------------- PRODOTTI ----------------
+  - name: catalogo
+    label: "Prodotti"
+    editor: { preview: false }
+    files:
+      - name: prodotti
+        label: "Catalogo prodotti"
+        file: "data/prodotti.json"
+        fields:
+          - name: prodotti
+            label: "Prodotti"
+            label_singular: "prodotto"
+            widget: list
+            summary: "{{fields.nome}} · {{fields.prezzo}} €"
+            fields:
+              - { name: nome, label: "Nome del prodotto", widget: string }
+              - { name: id, label: "Codice per l'indirizzo web (minuscolo, con trattini, es. gomitolo-merino-blu)", widget: string, pattern: ['^[a-z0-9-]+$', "Solo lettere minuscole, numeri e trattini"] }
+              - name: categoria
+                label: "Categoria"
+                widget: relation
+                collection: impostazioni
+                file: generali
+                search_fields: ["categorie.*.nome"]
+                display_fields: ["categorie.*.nome"]
+                value_field: "categorie.*.slug"
+              - { name: prezzo, label: "Prezzo (€)", widget: number, value_type: float, min: 0.01, step: 0.01 }
+              - { name: prezzo_barrato, label: "Prezzo prima dello sconto", widget: number, value_type: float, required: false, step: 0.01 }
+              - { name: immagine, label: "Foto principale", widget: image }
+              - { name: descrizione_breve, label: "Descrizione breve (1–2 frasi)", widget: text }
+              - { name: descrizione, label: "Descrizione completa", widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list, heading-two], editor_components: [] }
+              - { name: fibra, label: "Fibra / materiale (es. Lana merino, Cotone)", widget: string, required: false }
+              - name: colori
+                label: "Colori / varianti"
+                label_singular: "colore"
+                widget: list
+                required: false
+                summary: "{{fields.nome}}"
+                fields:
+                  - { name: nome, label: "Nome del colore", widget: string }
+                  - { name: hex, label: "Colore del pallino", widget: color }
+                  - { name: immagine, label: "Foto di questo colore", widget: image, required: false }
+              - name: dettagli
+                label: "Scheda tecnica"
+                label_singular: "riga"
+                widget: list
+                required: false
+                summary: "{{fields.etichetta}}: {{fields.valore}}"
+                fields:
+                  - { name: etichetta, label: "Voce (es. Peso)", widget: string }
+                  - { name: valore, label: "Valore (es. 50 g)", widget: string }
+              - { name: disponibile, label: "Disponibile", widget: boolean, default: true }
+              - { name: scorte, label: "Pezzi in magazzino (sotto 5 compare 'Ultimi pezzi')", widget: number, value_type: int, required: false }
+              - { name: in_evidenza, label: "Mostra in home page", widget: boolean, default: false }
+              - { name: novita, label: "Etichetta 'Novità'", widget: boolean, default: false }
+
+  # ---------------- BLOG ----------------
+  - name: blog
+    label: "Blog"
+    editor: { preview: false }
+    files:
+      - name: articoli
+        label: "Articoli"
+        file: "data/blog.json"
+        fields:
+          - name: articoli
+            label: "Articoli"
+            label_singular: "articolo"
+            widget: list
+            summary: "{{fields.data}} · {{fields.titolo}}"
+            fields:
+              - { name: titolo, label: "Titolo", widget: string }
+              - { name: id, label: "Codice per l'indirizzo web (minuscolo, con trattini)", widget: string, pattern: ['^[a-z0-9-]+$', "Solo lettere minuscole, numeri e trattini"] }
+              - { name: data, label: "Data", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+              - { name: copertina, label: "Immagine di copertina", widget: image, required: false }
+              - { name: estratto, label: "Riassunto (compare nell'elenco)", widget: text }
+              - { name: tag, label: "Etichette", widget: list, required: false }
+              - { name: pubblicato, label: "Pubblicato", widget: boolean, default: true }
+              - { name: corpo, label: "Testo dell'articolo", widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list, heading-two, heading-three], editor_components: [image] }
+
+  # ---------------- PAGINE INFORMATIVE ----------------
+  - name: pagine
+    label: "Pagine informative"
+    editor: { preview: false }
+    files:
+      - name: elenco
+        label: "Spedizioni, resi, condizioni, privacy, cookie"
+        file: "data/pagine.json"
+        fields:
+          - name: pagine
+            label: "Pagine"
+            label_singular: "pagina"
+            widget: list
+            summary: "{{fields.titolo}}"
+            fields:
+              - { name: titolo, label: "Titolo", widget: string }
+              - { name: id, label: "Codice per l'indirizzo web (minuscolo, con trattini)", widget: string, pattern: ['^[a-z0-9-]+$', "Solo lettere minuscole, numeri e trattini"] }
+              - { name: corpo, label: "Testo", widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list, heading-two, heading-three], editor_components: [] }
+
+  # ---------------- IMPOSTAZIONI ----------------
+  - name: impostazioni
+    label: "Impostazioni del negozio"
+    editor: { preview: false }
+    files:
+      - name: generali
+        label: "Nome, testi, colori, spedizioni e categorie"
+        file: "data/impostazioni.json"
+        fields:
+          - name: negozio
+            label: "Dati del negozio"
+            widget: object
+            fields:
+              - { name: nome, label: "Nome del negozio", widget: string }
+              - { name: slogan, label: "Sottotitolo sotto il nome", widget: string }
+              - { name: logo, label: "Logo (immagine quadrata)", widget: image, required: false }
+              - { name: email, label: "Email", widget: string }
+              - { name: telefono, label: "Telefono", widget: string }
+              - { name: indirizzo, label: "Indirizzo", widget: string }
+              - { name: partita_iva, label: "Partita IVA", widget: string }
+              - { name: link_mappa, label: "Link Google Maps", widget: string, required: false }
+              - { name: instagram, label: "Link Instagram", widget: string, required: false }
+              - { name: facebook, label: "Link Facebook", widget: string, required: false }
+              - name: orari
+                label: "Orari"
+                widget: list
+                summary: "{{fields.giorni}}: {{fields.ore}}"
+                fields:
+                  - { name: giorni, label: "Giorni", widget: string }
+                  - { name: ore, label: "Orario", widget: string }
+          - name: testi
+            label: "Testi del sito"
+            widget: object
+            fields:
+              - { name: barra_annuncio, label: "Barra in alto (lascia vuoto per nasconderla)", widget: string, required: false }
+              - { name: hero_titolo, label: "Titolo grande in home", widget: string }
+              - { name: hero_sottotitolo, label: "Testo sotto il titolo", widget: text }
+              - { name: hero_bottone, label: "Testo del pulsante", widget: string }
+              - { name: chi_siamo, label: "Pagina Chi siamo", widget: markdown, buttons: [bold, italic, link, bulleted-list, heading-two], editor_components: [image] }
+              - { name: newsletter_titolo, label: "Titolo newsletter", widget: string }
+              - { name: newsletter_testo, label: "Testo newsletter", widget: text }
+          - name: colori
+            label: "Colori del sito"
+            widget: object
+            fields:
+              - { name: principale, label: "Principale (copertina)", widget: color }
+              - { name: secondario, label: "Secondario (rosa)", widget: color }
+              - { name: terzo, label: "Terzo (menta)", widget: color }
+              - { name: quarto, label: "Quarto (burro)", widget: color }
+              - { name: accento, label: "Accento (pulsanti e prezzi)", widget: color }
+              - { name: testo, label: "Testo e piè di pagina", widget: color }
+              - { name: sfondo, label: "Sfondo", widget: color }
+          - name: spedizione
+            label: "Spedizione e ritiro"
+            widget: object
+            fields:
+              - { name: costo, label: "Costo spedizione (€)", widget: number, value_type: float, step: 0.01 }
+              - { name: gratis_sopra, label: "Spedizione gratuita sopra (€)", widget: number, value_type: float, required: false }
+              - { name: paesi, label: "Paesi in cui spedisci (codici: IT, SM, CH...)", widget: list, default: ["IT"] }
+              - { name: ritiro_in_negozio, label: "Permetti ritiro e pagamento in negozio", widget: boolean, default: true }
+          - name: categorie
+            label: "Categorie"
+            label_singular: "categoria"
+            widget: list
+            summary: "{{fields.nome}}"
+            fields:
+              - { name: nome, label: "Nome", widget: string }
+              - { name: slug, label: "Codice (minuscolo, senza spazi, es. filati)", widget: string, pattern: ['^[a-z0-9-]+$', "Solo lettere minuscole, numeri e trattini"] }
+              - { name: icona, label: "Icona", widget: select, options: [gomitolo, bottone, nastro, ago, rocchetto, forbici] }
+              - { name: colore, label: "Colore del cerchio", widget: color }

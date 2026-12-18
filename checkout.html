@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cassa</title>
+<meta name="claude:search" content="Bozza di sito e-commerce per una merceria e negozio di filati: catalogo con filtri, schede prodotto, carrello, cassa con pagamento Stripe o ritiro in negozio, blog e newsletter. Stile pastello con illustrazioni di gomitoli, bottoni e rocchetti.">
+<meta name="description" content="Completa il tuo ordine.">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-pagina="checkout">
+<div id="testata"></div>
+<main>
+
+  <section class="intesta">
+    <div class="wrap"><h1>Cassa</h1><p class="sotto">Scegli come ricevere e pagare il tuo ordine.</p></div>
+    
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <div class="vuoto nascosto" id="cassaVuota">Il carrello è vuoto. <a href="negozio.html">Torna al negozio</a></div>
+      <div class="cassa nascosto" id="cassaPiena">
+        <div class="pannello">
+          <h2 style="font-size:30px">Come preferisci?</h2>
+          <div class="metodi">
+            <label class="metodo"><input type="radio" name="metodo" value="online" checked>
+              <div><strong>Paga online e ricevi a casa</strong><span>Pagamento sicuro su Stripe. Inserirai l'indirizzo di spedizione nella pagina di pagamento.</span>
+              <div class="loghi"><b>Visa</b><b>Mastercard</b><b>Apple Pay</b><b>Google Pay</b></div></div></label>
+            <label class="metodo" id="metodoRitiro"><input type="radio" name="metodo" value="ritiro">
+              <div><strong>Ritira e paga in negozio</strong><span>Prenoti ora, paghi quando ritiri in <b id="indirizzoNegozio"></b>. Nessun costo di spedizione.</span></div></label>
+          </div>
+
+          <div id="pannelloOnline">
+            <button class="btn largo" id="paga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Paga in modo sicuro</button>
+            <p class="esito" id="esitoOnline" aria-live="polite"></p>
+            <p class="nota-legale">Procedendo con il pagamento accetti le <a href="info.html#condizioni-di-vendita">condizioni di vendita</a>. Hai 14 giorni per il <a href="info.html#spedizioni-e-resi">recesso</a>.</p>
+            <p class="sotto" style="font-size:15px">Verrai portato sulla pagina di pagamento di Stripe (certificata PCI DSS livello 1). Il nostro sito non vede né conserva i dati della tua carta.</p>
+          </div>
+
+          <div id="pannelloRitiro" class="nascosto">
+          <form id="formRitiro" name="prenotazione-ritiro" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="prenotazione-ritiro">
+            <p hidden><label>Non compilare <input name="bot-field"></label></p>
+            <textarea hidden name="ordine" id="ordineTesto"></textarea>
+            <div class="campi">
+              <label>Nome e cognome<input class="campo" id="rNome" name="nome" required autocomplete="name"></label>
+              <label>Telefono<input class="campo" id="rTel" name="telefono" type="tel" required autocomplete="tel"></label>
+              <label class="pieno">Email<input class="campo" id="rEmail" name="email" type="email" required autocomplete="email"></label>
+              <label class="pieno">Note (facoltative)<textarea class="campo" id="rNote" name="note" placeholder="Es. passo sabato mattina"></textarea></label>
+            </div>
+            <button class="btn largo" type="submit" style="margin-top:18px">Prenota il ritiro</button>
+            <p class="nota-legale">Prenotando accetti le <a href="info.html#condizioni-di-vendita">condizioni di vendita</a>. I tuoi dati servono solo a gestire l'ordine (<a href="info.html#privacy">informativa privacy</a>).</p>
+            <p class="esito" id="esitoRitiro" aria-live="polite"></p>
+          </form>
+          </div>
+        </div>
+
+        <aside class="pannello riepilogo">
+          <h2 style="font-size:30px">Il tuo ordine</h2>
+          <div id="riepilogo"></div>
+          <div id="voci" style="margin-top:14px"></div>
+          <div class="avviso">Hai un dubbio? Scrivici o passa in negozio: ti aiutiamo volentieri.</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="piede"></footer>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

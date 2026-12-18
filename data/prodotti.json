@@ -1,0 +1,33 @@
+{
+  "prodotti": [
+    {
+      "id": "gomitolo-merino-soffice",
+      "nome": "Gomitolo Merino Soffice",
+      "categoria": "filati",
+      "prezzo": 6.9,
+      "prezzo_barrato": null,
+      "immagine": "images/uploads/merino-rosa.svg",
+      "descrizione_breve": "Lana merino extrafine, morbidissima e non pizzica: perfetta per sciarpe, cappellini e capi per bambini.",
+      "descrizione": "Un filato **morbido e leggero** in pura lana merino extrafine, trattato per non infeltrire in lavatrice.\n\nIdeale per:\n\n- sciarpe, scaldacollo e cappelli\n- maglioni e cardigan leggeri\n- capi e copertine per neonati\n\nCon 4 gomitoli realizzi una sciarpa da adulto di circa 160 cm.",
+      "fibra": "Lana merino",
+      "colori": [
+        { "nome": "Rosa cipria", "hex": "#F4BFCB", "immagine": "images/uploads/merino-rosa.svg" },
+        { "nome": "Lavanda", "hex": "#CDBEF0", "immagine": "images/uploads/merino-lavanda.svg" },
+        { "nome": "Menta", "hex": "#AEE0C9", "immagine": "images/uploads/merino-menta.svg" },
+        { "nome": "Burro", "hex": "#FBE3A0", "immagine": "images/uploads/merino-burro.svg" }
+      ],
+      "dettagli": [
+        { "etichetta": "Composizione", "valore": "100% lana merino extrafine" },
+        { "etichetta": "Peso", "valore": "50 g" },
+        { "etichetta": "Lunghezza", "valore": "125 m" },
+        { "etichetta": "Ferri consigliati", "valore": "3,5 – 4 mm" },
+        { "etichetta": "Uncinetto consigliato", "valore": "4 mm" },
+        { "etichetta": "Lavaggio", "valore": "In lavatrice, programma lana 30 °C" }
+      ],
+      "disponibile": true,
+      "scorte": 24,
+      "in_evidenza": true,
+      "novita": true
+    }
+  ]
+}

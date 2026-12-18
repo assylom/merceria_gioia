@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g>
+      <ellipse cx="33.6" cy="53.28" rx="21.6" ry="3.12" fill="#33264A" opacity=".13"/>
+      <clipPath id="g1"><circle cx="30" cy="30" r="24"/></clipPath>
+      <circle cx="30" cy="30" r="24" fill="#F4BFCB"/>
+      <g clip-path="url(#g1)" fill="none">
+        
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="4.800000000000001" transform="rotate(-32 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="3.960000000000001" transform="rotate(-32 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="11.52" transform="rotate(-32 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="10.68" transform="rotate(-32 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="18.72" transform="rotate(-32 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="17.88" transform="rotate(-32 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="6.720000000000001" transform="rotate(40 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="5.880000000000001" transform="rotate(40 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="14.879999999999999" transform="rotate(40 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="14.04" transform="rotate(40 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+      <ellipse cx="30" cy="30" rx="23.759999999999998" ry="10.08" transform="rotate(98 30 30)" stroke="#33264A" stroke-opacity=".13" stroke-width="1.08"/>
+      <ellipse cx="30" cy="29.52" rx="23.28" ry="9.24" transform="rotate(98 30 30)" stroke="#fff" stroke-opacity=".45" stroke-width="0.43199999999999994"/>
+        <circle cx="40.08" cy="42" r="24.48" fill="#33264A" opacity=".1"/>
+        <circle cx="18" cy="16.799999999999997" r="12" fill="#fff" opacity=".22"/>
+        
+      </g>
+      
+    </g></svg>

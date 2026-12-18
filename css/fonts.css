@@ -1,0 +1,16 @@
+/* Caratteri ospitati sul sito stesso (nessuna richiesta a server esterni: meglio per la privacy/GDPR).
+   Fraunces e Nunito sono distribuiti con licenza SIL Open Font License 1.1 (uso libero, anche commerciale). */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url(../fonts/fraunces.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(../fonts/nunito.woff2) format("woff2");
+}
