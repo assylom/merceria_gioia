@@ -1,0 +1,8 @@
+{
+  "name": "merceria-ecommerce",
+  "private": true,
+  "description": "Sito e-commerce per merceria e filati",
+  "dependencies": {
+    "stripe": "^17.0.0"
+  }
+}

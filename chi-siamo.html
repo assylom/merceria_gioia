@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi siamo</title>
+<meta name="claude:search" content="Bozza di sito e-commerce per una merceria e negozio di filati: catalogo con filtri, schede prodotto, carrello, cassa con pagamento Stripe o ritiro in negozio, blog e newsletter. Stile pastello con illustrazioni di gomitoli, bottoni e rocchetti.">
+<meta name="description" content="La nostra storia, gli orari e come trovarci.">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-pagina="chi-siamo">
+<div id="testata"></div>
+<main>
+
+  <section class="intesta">
+    <div class="wrap"><h1>Chi siamo</h1><p class="sotto">La bottega, gli orari e come trovarci.</p></div>
+    
+  </section>
+  <section class="band">
+    <div class="wrap chi">
+      <div class="testo-ricco" id="storia"></div>
+      <aside class="scheda-info">
+        <div><h3>Orari</h3><table class="orari" id="orari"></table></div>
+        <div><h3>Dove siamo</h3><div id="contatti"></div></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band newsletter" aria-labelledby="nlTitolo">
+    <div class="wrap">
+      <div>
+        <h2 id="nlTitolo">Novità, schemi e colori nuovi</h2>
+        <p class="sotto" id="nlTesto">Iscriviti alla newsletter.</p>
+      </div>
+      <div>
+        <form class="newsletter-form" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>Non compilare <input name="bot-field"></label></p>
+          <input type="email" name="email" id="nlEmail" required placeholder="La tua email" aria-label="La tua email" autocomplete="email">
+          <button class="btn" type="submit">Iscrivimi</button>
+        </form>
+        <label class="check consenso"><input type="checkbox" form="nlForm" name="consenso" value="si" id="nlConsenso" required> Accetto di ricevere la newsletter e ho letto l'<a href="info.html#privacy">informativa privacy</a></label>
+        <p class="esito" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="piede"></footer>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

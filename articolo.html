@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articolo</title>
+<meta name="claude:search" content="Bozza di sito e-commerce per una merceria e negozio di filati: catalogo con filtri, schede prodotto, carrello, cassa con pagamento Stripe o ritiro in negozio, blog e newsletter. Stile pastello con illustrazioni di gomitoli, bottoni e rocchetti.">
+<meta name="description" content="Articolo del blog.">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-pagina="articolo">
+<div id="testata"></div>
+<main>
+  <section class="band"><article class="wrap articolo" id="articolo"><p class="carica">Caricamento…</p></article></section>
+
+  <section class="band newsletter" aria-labelledby="nlTitolo">
+    <div class="wrap">
+      <div>
+        <h2 id="nlTitolo">Novità, schemi e colori nuovi</h2>
+        <p class="sotto" id="nlTesto">Iscriviti alla newsletter.</p>
+      </div>
+      <div>
+        <form class="newsletter-form" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>Non compilare <input name="bot-field"></label></p>
+          <input type="email" name="email" id="nlEmail" required placeholder="La tua email" aria-label="La tua email" autocomplete="email">
+          <button class="btn" type="submit">Iscrivimi</button>
+        </form>
+        <label class="check consenso"><input type="checkbox" form="nlForm" name="consenso" value="si" id="nlConsenso" required> Accetto di ricevere la newsletter e ho letto l'<a href="info.html#privacy">informativa privacy</a></label>
+        <p class="esito" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="piede"></footer>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

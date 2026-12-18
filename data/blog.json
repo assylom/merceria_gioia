@@ -1,0 +1,14 @@
+{
+  "articoli": [
+    {
+      "id": "scegliere-il-primo-filato",
+      "titolo": "Come scegliere il filato giusto per il tuo primo progetto",
+      "data": "2026-12-10",
+      "copertina": "images/uploads/primo-filato.svg",
+      "estratto": "Spessore, fibra e colore: tre domande semplici per non sbagliare il primo gomitolo.",
+      "tag": ["Principianti", "Maglia"],
+      "pubblicato": true,
+      "corpo": "[Questo è un articolo di esempio: sostituiscilo con il tuo dal pannello Admin.]\n\nIniziare a lavorare a maglia è più facile con il filato giusto. Ecco tre domande da farti prima di scegliere.\n\n## 1. Quanto è spesso?\n\nPer il primo progetto scegli un filato **medio** (ferri da 4 a 5 mm): i punti si vedono bene e il lavoro cresce in fretta.\n\n## 2. Di che fibra è fatto?\n\n- **Lana merino**: morbida, elastica, perdona gli errori.\n- **Cotone**: fresco e definito, ma meno elastico.\n- **Misti**: un buon compromesso per l'uso di tutti i giorni.\n\n## 3. Che colore?\n\nEvita i colori molto scuri: sui toni chiari e pastello i punti si contano meglio.\n\nHai dubbi? Passa in negozio, ti aiutiamo a scegliere."
+    }
+  ]
+}

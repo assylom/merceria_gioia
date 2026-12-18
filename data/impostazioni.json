@@ -1,0 +1,51 @@
+{
+  "negozio": {
+    "nome": "Merceria Gioia",
+    "slogan": "Filati, bottoni e merceria",
+    "email": "[email@tuonegozio.it]",
+    "telefono": "[+39 000 000 0000]",
+    "indirizzo": "[Via Esempio 1, 00000 Città (XX)]",
+    "partita_iva": "[P.IVA 00000000000]",
+    "link_mappa": "https://maps.google.com/?q=Via+Esempio+1",
+    "instagram": "https://instagram.com/[tuonegozio]",
+    "facebook": "https://facebook.com/[tuonegozio]",
+    "orari": [
+      { "giorni": "Lunedì", "ore": "15:30 – 19:30" },
+      { "giorni": "Martedì – Venerdì", "ore": "9:00 – 13:00 · 15:30 – 19:30" },
+      { "giorni": "Sabato", "ore": "9:00 – 13:00" },
+      { "giorni": "Domenica", "ore": "Chiuso" }
+    ]
+  },
+  "testi": {
+    "barra_annuncio": "Spedizione gratuita sopra 49 € · Ritiro gratuito in negozio",
+    "hero_titolo": "Fili, colori e piccole meraviglie per le tue mani",
+    "hero_sottotitolo": "Filati morbidi, bottoni, nastri e tutto il necessario per cucire, lavorare a maglia e all'uncinetto. Scelti uno a uno in Merceria Gioia.",
+    "hero_bottone": "Scopri il negozio",
+    "chi_siamo": "## Una bottega piena di colori\n\n[Racconta qui la storia del tuo negozio: quando è nato, chi ci lavora, cosa lo rende speciale.]\n\nIn bottega trovi filati di lana, cotone e fibre naturali, bottoni di ogni forma, nastri, passamanerie e tutto quello che serve per i tuoi progetti.\n\n## Vieni a trovarci\n\nPassa in negozio per toccare i filati con mano, chiedere un consiglio o ritirare il tuo ordine online.",
+    "newsletter_titolo": "Novità, schemi e colori nuovi, una volta al mese",
+    "newsletter_testo": "Iscriviti alla newsletter: ti scriviamo quando arrivano filati nuovi o pubblichiamo un tutorial."
+  },
+  "colori": {
+    "principale": "#DCD0F7",
+    "secondario": "#F8CBD6",
+    "terzo": "#C4EBDA",
+    "quarto": "#FFEFB8",
+    "accento": "#D6457A",
+    "testo": "#33264A",
+    "sfondo": "#FFF9F6"
+  },
+  "spedizione": {
+    "costo": 5.9,
+    "gratis_sopra": 49,
+    "paesi": ["IT"],
+    "ritiro_in_negozio": true
+  },
+  "categorie": [
+    { "nome": "Filati", "slug": "filati", "icona": "gomitolo", "colore": "#F8CBD6" },
+    { "nome": "Bottoni", "slug": "bottoni", "icona": "bottone", "colore": "#C4EBDA" },
+    { "nome": "Nastri e passamanerie", "slug": "nastri", "icona": "nastro", "colore": "#FFEFB8" },
+    { "nome": "Aghi e uncinetti", "slug": "aghi", "icona": "ago", "colore": "#DCD0F7" },
+    { "nome": "Fili per cucire", "slug": "fili", "icona": "rocchetto", "colore": "#FFD6C4" },
+    { "nome": "Accessori", "slug": "accessori", "icona": "forbici", "colore": "#CFE6F7" }
+  ]
+}
